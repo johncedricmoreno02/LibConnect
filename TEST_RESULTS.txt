@@ -1,0 +1,33 @@
+test_active_protection (test_demo.DemoTests.test_active_protection) ... ok
+test_bst_delete_and_search (test_demo.DemoTests.test_bst_delete_and_search) ... ok
+test_duplicate_and_empty (test_demo.DemoTests.test_duplicate_and_empty) ... ok
+test_fifo_and_return (test_demo.DemoTests.test_fifo_and_return) ... ok
+test_raw_dsa (test_demo.DemoTests.test_raw_dsa) ... ok
+test_unavailable_keeps_front (test_demo.DemoTests.test_unavailable_keeps_front) ... ok
+test_undo_lifo (test_demo.DemoTests.test_undo_lifo) ... ok
+test_unsafe_undo (test_demo.DemoTests.test_unsafe_undo) ... ok
+test_errors (test_http.HTTPTests.test_errors) ... 127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
+ok
+test_workflow (test_http.HTTPTests.test_workflow) ... 127.0.0.1 - - [15/Dec/2026 12:15:48] "GET / HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /style.css HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /demo.js HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /api/state HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
+ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.537s
+
+OK
