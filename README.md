@@ -1,15 +1,15 @@
 # LibConnect — Core DSA demo
 
-A simplified educational prototype for Marikina Polytechnic College Library. It demonstrates laptop borrowing, desktop PC use and Content Creation Laboratory walk-in use. The original cloud project is separate and unchanged. All inventory and student names are fictional; no real accounts or bookings are supported. Data resets when the server stops. CCL time-slot scheduling, login, roles, cloud authentication and database persistence are deliberately outside this demo.
+A simplified educational prototype for Marikina Polytechnic College Library. It demonstrates laptop borrowing, desktop PC use and Content Creation Laboratory walk-in use. The original cloud project is separate and unchanged. All inventory and student names are fictional; no real accounts or bookings are supported. Data persists across restarts in SQLite; Reset demo explicitly clears sample transactions and edits. CCL time-slot scheduling, login, roles and cloud authentication remain outside this demo.
 
 ## Start
 
 1. Extract the folder and open it in VS Code or a terminal.
-2. Install Python 3.10 or newer if needed (no pip dependencies).
+2. Install Python 3.10 or newer. Run `python -m pip install -r requirements.txt`.
 3. Run `python app.py` (Windows: `py app.py`).
 4. Open http://127.0.0.1:8000 in a browser. Stop using Ctrl+C.
 
-This single-user local demo uses Python's built-in HTTP server rather than Flask, to avoid installing dependencies. HTML/CSS/vanilla JavaScript are unchanged as technologies. Do not expose this development server to the public internet. GitHub can hold the source, but Supabase/Render are not required. No SQLite is used.
+This local demo uses Flask and SQLite. HTML/CSS/vanilla JavaScript and the custom Python ADTs and DSA algorithms are preserved. The database is created automatically at `instance/libconnect.db`; set `LIBCONNECT_DB` to use another local file. SQLite stores a versioned JSON snapshot in one table, preserving queue order, linked-list order, undo history, resource identity, request IDs and BST shape. Each mutation runs inside a SQLite transaction. SQL does not replace the DSA operations. Do not expose this unauthenticated demo to the public internet. Supabase and Render are not required.
 
 ## Demonstration (10–15 minutes)
 
@@ -35,3 +35,7 @@ All structures store O(n) elements; individual iterative operations use O(1) aux
 ## Test
 
 Run `python -m unittest -v`. Browser interface is supplied as actual HTML/JS; automated tests verify the server endpoints and data-structure workflows. No real institution policies or operational claims are made.
+
+## Migration verification
+
+`python -m unittest -v test_demo test_database` runs the DSA and persistence tests without Flask. After installing requirements, `python -m unittest -v` also runs HTTP and Flask integration tests. GitHub Actions runs the complete suite. The original cloud project is not part of this migration.
