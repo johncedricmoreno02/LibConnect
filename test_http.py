@@ -1,10 +1,12 @@
-import json, threading, unittest
+import json, threading, unittest, tempfile
+from pathlib import Path
 from urllib.request import urlopen, Request
 from urllib.error import HTTPError
 from app import make_server
 class HTTPTests(unittest.TestCase):
     def setUp(self):
-        self.server=make_server(0); self.url=f'http://127.0.0.1:{self.server.server_port}'; self.thread=threading.Thread(target=self.server.serve_forever,daemon=True); self.thread.start()
+        self.tmp=tempfile.TemporaryDirectory(); self.addCleanup(self.tmp.cleanup)
+        self.server=make_server(0, Path(self.tmp.name)/'test.db'); self.url=f'http://127.0.0.1:{self.server.server_port}'; self.thread=threading.Thread(target=self.server.serve_forever,daemon=True); self.thread.start()
     def tearDown(self): self.server.shutdown(); self.server.server_close(); self.thread.join()
     def call(self,action,**kw):
         req=Request(self.url+'/api/action',json.dumps({'action':action,**kw}).encode(),{'Content-Type':'application/json'})

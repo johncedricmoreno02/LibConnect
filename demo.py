@@ -1,4 +1,4 @@
-"""Library workflow and ADTs. All records are fictional and held in memory."""
+"""Library workflow and ADTs. All records are fictional; operations use in-memory DSA objects."""
 from dataclasses import dataclass, asdict
 from dsa import LinkedList, Queue, Stack, BST, benchmark
 

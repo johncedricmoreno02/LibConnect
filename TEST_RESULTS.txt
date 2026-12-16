@@ -6,28 +6,16 @@ test_raw_dsa (test_demo.DemoTests.test_raw_dsa) ... ok
 test_unavailable_keeps_front (test_demo.DemoTests.test_unavailable_keeps_front) ... ok
 test_undo_lifo (test_demo.DemoTests.test_undo_lifo) ... ok
 test_unsafe_undo (test_demo.DemoTests.test_unsafe_undo) ... ok
-test_errors (test_http.HTTPTests.test_errors) ... 127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 400 -
-ok
-test_workflow (test_http.HTTPTests.test_workflow) ... 127.0.0.1 - - [15/Dec/2026 12:15:48] "GET / HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /style.css HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /demo.js HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "GET /api/state HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-127.0.0.1 - - [15/Dec/2026 12:15:48] "POST /api/action HTTP/1.1" 200 -
-ok
+test_concurrent_allocation (test_database.StorageTests.test_concurrent_allocation) ... ok
+test_reset_persists (test_database.StorageTests.test_reset_persists) ... ok
+test_restart_preserves_all_structures (test_database.StorageTests.test_restart_preserves_all_structures) ... ok
+test_rollback (test_database.StorageTests.test_rollback) ... ok
+test_undo_identity_and_reused_id (test_database.StorageTests.test_undo_identity_and_reused_id) ... ok
 
 ----------------------------------------------------------------------
-Ran 10 tests in 0.537s
+Ran 13 tests in 0.647s
 
 OK
+
+Flask HTTP tests: pending (Flask dependency unavailable in local sandbox).
+Python compilation and JavaScript syntax check passed.
